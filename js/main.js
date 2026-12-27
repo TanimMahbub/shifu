@@ -195,7 +195,7 @@ jQuery(document).on('keydown', function(event) {
 });
 
 // instance of fuction while Document ready event   
-jQuery(document).on('ready', function() {
+jQuery(function() {
     (function($) {
         tilt();
         WavesActivation();
